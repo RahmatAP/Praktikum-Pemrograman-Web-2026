@@ -2,7 +2,7 @@
 
 Aplikasi web untuk mahasiswa praktikum: registrasi, login, dashboard, profil, dan logout. Halaman dashboard dan profil hanya bisa dibuka setelah login.
 
-**Live Demo (Vercel):** belum tersedia
+**Live Demo (Vercel):** (https://sistem-login-praktikum.vercel.app/)
 
 ## Tech Stack
 
